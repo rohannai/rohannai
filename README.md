@@ -1,16 +1,13 @@
 # Rohan M
 
-Computer Science graduate specializing in AI and machine learning. I build Python projects around language models and look at how to verify what they generate. I’m open to junior AI/ML and Generative AI engineering roles.
+Computer Science graduate specializing in AI and machine learning. I build Python applications around language models and test whether their outputs are supported by the evidence. I’m open to junior AI/ML and Generative AI engineering roles.
 
-## Featured project
+## Featured projects
 
-### [VeriPhi](https://github.com/rohannai/VeriPhi) · Verilog generation from plain English
-
-VeriPhi explores how a language model can turn a hardware specification into candidate Verilog RTL. The inference notebook starts with a 4-bit adder. A syntax check can tell you whether the output compiles. A testbench can tell you whether it adds correctly for the inputs it exercises.
-
-| Start here | What you’ll see |
+| Project | What to inspect |
 | --- | --- |
-| [4-bit adder demo](https://github.com/rohannai/VeriPhi/blob/main/testing.ipynb) | Prompt, model inference, and decoded output |
-| [Fine-tuning notebook](https://github.com/rohannai/VeriPhi/blob/main/Finetuning.ipynb) | Dataset loading and supervised fine-tuning workflow |
+| [Support Runbook RAG](https://github.com/rohannai/support-runbook-rag) | Local document Q&A with BM25 and Ollama embeddings, file-and-line citations, and a [14-question retrieval evaluation](https://github.com/rohannai/support-runbook-rag/blob/main/eval/cases.json). |
+| [Social Media AI Agent](https://github.com/rohannai/social-media-ai-agent) | FastAPI and LangChain service that uses Ollama to turn pasted transcripts into structured LinkedIn posts and Instagram captions. Start with the [API quick start](https://github.com/rohannai/social-media-ai-agent#run-on-windows). |
+| [VeriPhi](https://github.com/rohannai/VeriPhi) | Natural-language hardware specifications to candidate Verilog RTL. Explore the [4-bit adder demo](https://github.com/rohannai/VeriPhi/blob/main/testing.ipynb) and the [fine-tuning notebook](https://github.com/rohannai/VeriPhi/blob/main/Finetuning.ipynb). |
 
-I’m currently building skills in LLM applications and AI agents with Python, LangChain, and FastAPI.
+**Tools across these projects:** Python, FastAPI, LangChain, Ollama, PyTorch, and Hugging Face Transformers.
